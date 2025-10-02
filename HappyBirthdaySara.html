@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>تولدت مبارک سارا!</title>
+
+    <style>
+
+        body {
+
+            font-family: 'Arial', sans-serif;
+
+            text-align: center;
+
+            background: linear-gradient(to bottom, #ffe6f0, #b3e0ff);
+
+            /* پس‌زمینه صورتی و آبی */
+
+            margin: 0;
+
+            padding: 0;
+
+            min-height: 100vh;
+
+            overflow: hidden;
+
+            color: #d63384;
+
+        }
+
+
+
+        .container {
+
+            margin-top: 10vh;
+
+            position: relative;
+
+            z-index: 10;
+
+        }
+
+
+
+        /* انیمیشن عنوان اصلی */
+
+        .birthday-text {
+
+            font-size: 3em;
+
+            margin-bottom: 30px;
+
+            opacity: 0;
+
+            /* در ابتدا متن مخفی است */
+
+            animation: fadeInScale 2s ease-in-out forwards;
+
+            /* اجرای انیمیشن */
+
+        }
+
+
+
+        @keyframes fadeInScale {
+
+            from {
+
+                opacity: 0;
+
+                transform: scale(0.5);
+
+            }
+
+
+
+            to {
+
+                opacity: 1;
+
+                transform: scale(1);
+
+            }
+
+        }
+
+
+
+        /* استایل کیک */
+
+        .cake {
+
+            width: 150px;
+
+            height: 100px;
+
+            margin: 20px auto;
+
+            position: relative;
+
+            cursor: pointer;
+
+            /* برای کلیک کردن */
+
+        }
+
+
+
+        .cake-base {
+
+            width: 150px;
+
+            height: 50px;
+
+            background-color: #f8c471;
+
+            /* رنگ بدنه کیک */
+
+            border-radius: 10px 10px 0 0;
+
+        }
+
+
+
+        .cake-top {
+
+            width: 130px;
+
+            height: 30px;
+
+            background-color: #f39c12;
+
+            /* رنگ روی کیک */
+
+            border-radius: 50px 50px 0 0;
+
+            margin: 0 auto;
+
+        }
+
+
+
+        /* انیمیشن شمع‌ها */
+
+        .candle {
+
+            width: 10px;
+
+            height: 30px;
+
+            background-color: white;
+
+            position: absolute;
+
+            top: -40px;
+
+            border-radius: 5px;
+
+        }
+
+
+
+        .flame {
+
+            width: 15px;
+
+            height: 25px;
+
+            background-color: gold;
+
+            border-radius: 50% 50% 20% 20%;
+
+            position: absolute;
+
+            top: -30px;
+
+            left: -2.5px;
+
+            opacity: 0;
+
+            animation: flicker 1s infinite alternate, lightUp 0.5s 2s forwards;
+
+            /* انیمیشن شعله */
+
+        }
+
+
+
+        .candle:nth-child(1) {
+
+            left: 40px;
+
+        }
+
+
+
+        .candle:nth-child(2) {
+
+            left: 70px;
+
+        }
+
+
+
+        .candle:nth-child(3) {
+
+            left: 100px;
+
+        }
+
+
+
+        @keyframes flicker {
+
+            0% {
+
+                transform: scaleY(1);
+
+                background-color: gold;
+
+            }
+
+
+
+            100% {
+
+                transform: scaleY(1.1);
+
+                background-color: orange;
+
+            }
+
+        }
+
+
+
+        @keyframes lightUp {
+
+            to {
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+
+        /* انیمیشن بالون‌ها */
+
+        .balloon {
+
+            width: 40px;
+
+            height: 50px;
+
+            border-radius: 50%;
+
+            position: absolute;
+
+            bottom: -100px;
+
+            /* شروع از پایین صفحه */
+
+            animation: floatUp 15s linear infinite;
+
+        }
+
+
+
+        .balloon-string {
+
+            width: 2px;
+
+            height: 40px;
+
+            background-color: gray;
+
+            position: absolute;
+
+            top: 50px;
+
+            left: 50%;
+
+        }
+
+
+
+        /* ایجاد بالون‌های رنگی در موقعیت‌های مختلف */
+
+        .balloon:nth-child(1) {
+
+            background-color: #ff6b6b;
+
+            /* قرمز */
+
+            left: 10%;
+
+            animation-delay: 0s;
+
+        }
+
+
+
+        .balloon:nth-child(2) {
+
+            background-color: #48dbfb;
+
+            /* آبی */
+
+            left: 25%;
+
+            animation-delay: 2s;
+
+        }
+
+
+
+        .balloon:nth-child(3) {
+
+            background-color: #1dd1a1;
+
+            /* سبز */
+
+            left: 50%;
+
+            animation-delay: 4s;
+
+        }
+
+
+
+        .balloon:nth-child(4) {
+
+            background-color: #feca57;
+
+            /* زرد */
+
+            left: 75%;
+
+            animation-delay: 6s;
+
+        }
+
+
+
+        .balloon:nth-child(5) {
+
+            background-color: #ff9ff3;
+
+            /* صورتی */
+
+            left: 90%;
+
+            animation-delay: 8s;
+
+        }
+
+
+
+        @keyframes floatUp {
+
+            to {
+
+                bottom: 100vh;
+
+                /* حرکت به بالای صفحه */
+
+                opacity: 0;
+
+            }
+
+        }
+
+
+
+        /* پیام پاپ آپ */
+
+        .message {
+
+            display: none;
+
+            position: fixed;
+
+            top: 50%;
+
+            left: 50%;
+
+            transform: translate(-50%, -50%);
+
+            background-color: rgba(255, 255, 255, 0.95);
+
+            padding: 30px;
+
+            border-radius: 15px;
+
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+
+            z-index: 100;
+
+            max-width: 80%;
+
+            animation: popIn 0.5s ease-out;
+
+        }
+
+
+
+        @keyframes popIn {
+
+            from {
+
+                transform: translate(-50%, -50%) scale(0.5);
+
+                opacity: 0;
+
+            }
+
+
+
+            to {
+
+                transform: translate(-50%, -50%) scale(1);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+
+        .close-btn {
+
+            position: absolute;
+
+            top: 10px;
+
+            left: 15px;
+
+            cursor: pointer;
+
+            font-size: 1.5em;
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+    <!-- بالون‌ها -->
+
+    <div class="balloon">
+
+        <div class="balloon-string"></div>
+
+    </div>
+
+    <div class="balloon">
+
+        <div class="balloon-string"></div>
+
+    </div>
+
+    <div class="balloon">
+
+        <div class="balloon-string"></div>
+
+    </div>
+
+    <div class="balloon">
+
+        <div class="balloon-string"></div>
+
+    </div>
+
+    <div class="balloon">
+
+        <div class="balloon-string"></div>
+
+    </div>
+
+
+
+    <!-- محتوای اصلی -->
+
+    <div class="container">
+
+        <h1 class="birthday-text">تولدت مبارک سارا!</h1>
+
+
+
+        <!-- کیک قابل کلیک -->
+
+        <div class="cake" onclick="showMessage()">
+
+            <div class="cake-base"></div>
+
+            <div class="cake-top"></div>
+
+            <!-- شمع ۱ -->
+
+            <div class="candle">
+
+                <div class="flame"></div>
+
+            </div>
+
+            <!-- شمع ۲ -->
+
+            <div class="candle">
+
+                <div class="flame"></div>
+
+            </div>
+
+            <!-- شمع ۳ -->
+
+            <div class="candle">
+
+                <div class="flame"></div>
+
+            </div>
+
+        </div>
+
+        <p>روی کیک کلیک کن!</p>
+
+    </div>
+
+
+
+    <!-- پیام مخفی -->
+
+    <div id="birthdayMessage" class="message">
+
+        <span class="close-btn" onclick="closeMessage()">&times;</span>
+
+        <h2>برای عزیزترین سارا</h2>
+
+        <p>سارای گلم، دخترخاله‌ات،</p>
+
+        <p>امروز روز توست! روزی برای جشن گرفتن تمام قشنگی‌هایی که به دنیا میاری.
+
+            <br> آرزومندم همیشه همینطور پر از انرژی، شادی و نور باشی.
+
+            <br> به تمام آرزوهات برسی و همیشه بخندی!
+
+            <br> عاشقانه دوستت داریم!
+
+        </p>
+
+        <p><strong>تولدت مبارک!</strong></p>
+
+    </div>
+
+
+
+    <script>
+
+        function showMessage() {
+
+            document.getElementById('birthdayMessage').style.display = 'block';
+
+        }
+
+
+
+        function closeMessage() {
+
+            document.getElementById('birthdayMessage').style.display = 'none';
+
+        }
+
+
+
+        // پخش موسیقی (اختیاری - نیاز به فایل صوتی دارید)
+
+        // let audio = new Audio('happy-birthday.mp3');
+
+        // audio.play();
+
+    </script>
+
+</body>
+
+</html>
